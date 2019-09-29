@@ -1,6 +1,6 @@
 Some content comes in PDF form, particularly 8.5 in. by 11 in. flyers. It has become tedious to repeat the operations necessary to convert a flyer to images suitable for a web page. The usual intent is to have an interested user click an image to bring up the full PDF, thereby reducing for most users the quantity of data coming from a server.
 
-I had been using a height of 360 px as a standard image dimension but the fliers come to me as 850 px by 1100 px PDF images. In a fit of cleverness, I noticed the ratio 850/1100 = 1700/2200 and reduced the fraction to 17/22.
+I had been using a height of 360 px as a standard image dimension but the fliers come to me as 850 px by 1100 px PDF images and the numbers do not divide nicely. In a fit of cleverness, I noticed the ratio 850/1100 = 1700/2200 and reduced the fraction to 17/22.
 
 Here is another way to look at this. The list of all positive divisors of 850 is as follows: 1, 2, 5, 10, 17, 25, 34, 50, 85, 170, 425, 850. The list of all positive divisors of 1100 is as follows: 1, 2, 4, 5, 10, 11, 20, 22, 25, 44, 50, 55, 100, 110, 220, 275, 550, 1100. The common divisors are 1, 2, 5, 10, 25, 50. The greatest common divisor is 50.
 
