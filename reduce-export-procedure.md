@@ -6,5 +6,5 @@ Here is another way to look at this. The list of all positive divisors of 850 is
 
 It is easy to see an incoming 850 px by 1100 px can be neatly converted to 255 px by 330 px without round off. I decided to methodically convert to a height of 330 px for this special case of 8.5 in. by 11 in. content.
 
-What other ratios look promising with respect to reducing bandwidth? Let's multiply numerator and denominator by increasing integers: ```{17/22, 34/44, 51/66, 68/88, 85/110, 102/132, 119/154, 136/176, 153/198, 170/220, 187/242, 204/264, 221/286, 238/308, 255/330}```. Perhaps I should someday try 255/308.
+What other ratios look promising with respect to reducing bandwidth while maintaining the spirit of the original document? Let's multiply numerator and denominator by increasing integers: ```{17/22, 34/44, 51/66, 68/88, 85/110, 102/132, 119/154, 136/176, 153/198, 170/220, 187/242, 204/264, 221/286, 238/308, 255/330}```. Perhaps I should someday try 255/308.
 
